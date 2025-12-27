@@ -1,7 +1,9 @@
 [project]
-name = "ladybug"
+name = "agent-knowledge-base"
 version = "0.1.0"
-description = "Add your description here"
+description = "Graph database for agent-tool relationships using KuzuDB"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "kuzu>=0.11.3",
+]
